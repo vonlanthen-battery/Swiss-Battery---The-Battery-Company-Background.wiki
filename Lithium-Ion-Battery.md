@@ -14,7 +14,15 @@ Much research is currently focused on developing electrolytes that can withstand
 
 Attempts are also being made to develop solid-state electrolytes. These have some advantages - at least in theory. It is hoped that cells with such electrolytes will not catch fire in the event of accidents or incorrect handling (or even less frequently) and that they will help lithium-ion batteries to last much longer and be less sensitive to temperature. Safety is increased because such batteries cannot leak. One of the biggest problems of solid-state electrolytes is currently the boundary layer to the active material. There must not be a high resistance there and contact with the electrolyte must not be lost in case of volume changes in the electrodes.
 
-### Properties of The Lithium Ion Battery
+### Cathode materials
+
+LIB-cathodes consist of a current conductor (usually aluminum foils) on which an active material is deposited, in which the current and the lithium ions can be stored. Various of these active materials are described below.
+
+### Anode materials
+LIB-anodes consist of a current conductor (typically copper foils) on which an active material is deposited, in which the current is stored. Various of these active anode materials are described here.
+
+
+### Properties of The Lithium-ion Battery
 
 For the development of batteries, the rough guiding principle is to distribute more and more energy in less space and with less weight. No element meets this requirement better than lithium: It has the most negative normal potential of -3.05 V against hydrogen, which makes it the most "electrochemically active" of all metals. It has the lowest atomic mass of all metals and a low density of 0.534 g/cm3.
 
