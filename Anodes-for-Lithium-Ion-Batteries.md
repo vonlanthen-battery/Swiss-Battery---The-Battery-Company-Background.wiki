@@ -1,11 +1,15 @@
 # Anodes for Lithium-Ion Batteries
 
-Graphite
+## Graphite
+
 Abbreviation: C (derived from the abbreviation for the chemical element carbon).
 
 Currently, anodes based on carbon (graphite) are mostly used in lithium-ion cells. They have a low electrode potential and hardly expand during charging.
 
+Read more about [Graphite Anode](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Graphite-As-Anode-materials)
+
 Lithium titanium spinel
+
 Synonyms: lithium titanate, lithium titanium oxide.
 Abbreviations: LTO or as chemical formula: Li4Ti5O12
 
