@@ -20,7 +20,7 @@ Read more about the [Swiss Battery Industries](https://swissbattery.com/swiss-ba
 
 ### Swiss Battery Technology
 
-The founders of SwissBattery.com (Swiss Battery SWIBA) have been awarded with multiple prestigious awards and multimillion funding for their contribution to cutting-edge swiss battery technologies.
+The founders of SwissBattery.com (Swiss Battery SWIBA) have been awarded with multiple prestigious awards and multimillion funding for their contribution to cutting-edge swiss battery technologies using [Lithium-metal as the Anode](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Anodes-for-Lithium-Ion-Batteries#lithium-metal) and [Renewable cathodes](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Cathode-materials-for-Batteries).
 
 ARPA-e is one of the most competitive energy funding scheme in the United States. [ARPA-e](https://arpa-e.energy.gov/) support promising high-risk high-gain energy technologies in the US which could be game-changing in the near future. 
 
