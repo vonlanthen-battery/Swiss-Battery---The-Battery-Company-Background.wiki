@@ -10,10 +10,12 @@ No battery type is as diverse as lithium-ion batteries. There are dozens of elec
 
 Because lithium reacts violently with water, anhydrous lithium salts (usually LiPF6) in organic solvents are usually used as an electrolyte. Additives are also often added to it to improve certain properties - for example, to wet the electrode better with the electrolyte.
 
+Read more about [Electrolyte-for-Lithium-Ion-Batteries](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Electrolyte-for-Lithium-Ion-Batteries) >>
+
 
 ### Cathode materials
 
-LIB-cathodes consist of a current conductor (usually aluminum foils) on which an active material is deposited, in which the current and the lithium ions can be stored. Various of these [Cathode-materials](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Cathode-materials-for-Batteries) are described below.
+LIB-cathodes consist of a current conductor (usually aluminum foils) on which an active material is deposited, in which the current and the lithium ions can be stored. Various of these [Cathode-materials](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Cathode-materials-for-Batteries) are described here.
 
 ### Anode materials
 LIB-anodes consist of a current conductor (typically copper foils) on which an active material is deposited, in which the current is stored. Various of these [anodes-for-lithium-ion-batteries](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Anodes-for-Lithium-Ion-Batteries#anodes-for-lithium-ion-batteries).
