@@ -10,11 +10,19 @@ The Swiss battery company is an independent Swiss enterprise founded in 2018. Sw
 
 During the planning period between 2014 and 2017 the founders of Swiss Battery were awarded with[ multiple prestigious](https://swissbattery.com/awards-for-game-changing-battery-technologies/) [multimillion energy research awards](https://swissbattery.com/awards-for-game-changing-battery-technologies/) for their outstanding [battery research and inventions](https://swissbattery.com/awards-for-game-changing-battery-technologies/) in the field of rechargeable batteries.
 
-Read more information about the [Swiss Battery Story](https://swissbattery.com/amazing-battery-company-story/)
+Read more information about the [Swiss Battery Story](https://swissbattery.com/amazing-battery-company-story/).
 
-### Swiss Battery Technology and Applications
+### Swiss Battery Industries and Applications
 
 The Swiss Battery products find use in multiple industries: aviation, aerospace, automotive industry, Lithium-Ion, energy storage, energy, solar, utilities, defense, aerospace, chemistry, metal industry.
 
-Read more about the [Swiss Battery Industries](https://swissbattery.com/swiss-battery/)
+Read more about the [Swiss Battery Industries](https://swissbattery.com/swiss-battery/).
+
+### Swiss Battery Technology
+
+The founders of SwissBattery.com (Swiss Battery SWIBA) have been awarded with multiple prestigious awards and multimillion funding for their contribution to cutting-edge swiss battery technologies.
+
+ARPA-e is one of the most competitive energy funding scheme in the United States. ARPA-e support promising high-risk high-gain energy technologies in the US which could be game-changing in the near future. 
+
+Read more about the [Swiss Battery Technology](https://swissbattery.com/awards-for-game-changing-battery-technologies/).
 
