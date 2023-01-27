@@ -13,10 +13,10 @@ Because lithium reacts violently with water, anhydrous lithium salts (usually Li
 
 ### Cathode materials
 
-LIB-cathodes consist of a current conductor (usually aluminum foils) on which an active material is deposited, in which the current and the lithium ions can be stored. Various of these active materials are described below.
+LIB-cathodes consist of a current conductor (usually aluminum foils) on which an active material is deposited, in which the current and the lithium ions can be stored. Various of these [Cathode-materials](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Cathode-materials-for-Batteries) are described below.
 
 ### Anode materials
-LIB-anodes consist of a current conductor (typically copper foils) on which an active material is deposited, in which the current is stored. Various of these active anode materials are described here.
+LIB-anodes consist of a current conductor (typically copper foils) on which an active material is deposited, in which the current is stored. Various of these [anodes-for-lithium-ion-batteries](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Anodes-for-Lithium-Ion-Batteries#anodes-for-lithium-ion-batteries).
 
 
 ### Properties of The Lithium-ion Battery
