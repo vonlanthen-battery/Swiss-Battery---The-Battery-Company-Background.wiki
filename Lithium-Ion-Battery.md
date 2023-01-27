@@ -4,7 +4,7 @@ Without lithium-ion batteries, LIB for short, which belong to the metal-ion batt
 
 ## Structure of the LIB
 
-No battery type is as diverse as lithium-ion batteries. There are dozens of electrode materials with different properties. Depending on which one is combined as anode and cathode, batteries result that are better or worse suited for different applications. It is therefore important to classify the type precisely when talking about a lithium-ion battery. Thus, it is informative to mention the cathode and anode material - such as NMC graphite or LFP-LTO - and other special components - for example, if a solid-state electrolyte is used instead of a liquid electrolyte.
+No battery type is as diverse as lithium-ion batteries. There are dozens of electrode materials with different properties. Depending on which one is combined as anode and cathode, batteries result that are better or worse suited for different applications. It is therefore important to classify the type precisely when talking about a lithium-ion battery. Thus, it is informative to mention the cathode and anode material - such as NMC [Grafit](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Graphite-As-Anode-materials) or LFP-LTO - and other special components - for example, if a solid-state electrolyte is used instead of a liquid electrolyte.
 
 ### Electrolyte
 
