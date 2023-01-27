@@ -4,7 +4,7 @@
 
 Abbreviation: C (derived from the abbreviation for the chemical element carbon).
 
-Currently, anodes based on carbon (graphite) are mostly used in lithium-ion cells. They have a low electrode potential and hardly expand during charging.
+Currently, anodes based on carbon (graphite) are mostly used in [Lithium-Ion Battery](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Lithium-Ion-Battery). They have a low electrode potential and hardly expand during charging.
 
 Read more about [Graphite Anode](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Graphite-As-Anode-materials)
 
