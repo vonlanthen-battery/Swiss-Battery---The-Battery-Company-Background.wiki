@@ -34,3 +34,25 @@ Abbreviations: LFP or as chemical formula: LiFePO4
 
 Phosphate-based materials have better thermal and chemical electrochemical stabilities than other lithium-ion cathode materials. LFP cells are very safe batteries. They are fire-resistant in case of overcharging and more resistant in case of short circuits. In case of misuse, this cathode material does not release oxygen, does not burn and is accordingly insensitive to heat. Lithium iron phosphate cells also have a longer life (1000 to 3000 cycles). However, due to their low nominal voltage of 3.2 V, they have a lower energy density than many other cathode materials such as NMC or NCA. Another disadvantage is that the self-discharge is higher than that of other LIB types. But LFP cathodes support higher voltages and correspondingly higher currents, which makes them suitable for use in fast-charging LIBs.
 
+## Lithium nickel cobalt aluminum oxide
+
+Abbreviations: NCA or as chemical formula: LiNiCoAlO2
+
+NCA has been available as a cathode material since 1999 - at least for special applications. Like NMC, it has a high specific energy density, good performance and a long lifetime.
+
+## Other research cathode materials
+with manganese (LMnP)
+other lithium metal phosphates
+with nickel (LNiP)
+Vanadium oxide
+Metal sulphides
+Metal silicates
+with manganese and iron (LMFP)
+Lithium- and manganese-rich compounds such as LMNO
+Blends (mixtures of different cathode materials): such as NMC with LFP or NMC with LMFP
+Metal fluorides
+with cobalt (LcoP)
+Iron fluoride
+Copper fluoride
+Iron copper fluoride
+
