@@ -28,6 +28,5 @@ Read more about the [Swiss Battery Technology](https://swissbattery.com/awards-f
 
 Read about the [Nobel Prize in Chemistry 2019 for the Lithium-Ion Battery Technology](https://www.nobelprize.org/prizes/chemistry/2019/summary/)
 
-<meta name="google-site-verification" content="AF2MUnAQ7R3z4UmE1r71-th
-`google-site-verification=AF2MUnAQ7R3z4UmE1r71-thwdjbk70hEjwrqyyP2ywo`
+`<meta name="google-site-verification" content="AF2MUnAQ7R3z4UmE1r71-thwdjb`
 
