@@ -22,7 +22,7 @@ Read more about the [Swiss Battery Industries](https://swissbattery.com/swiss-ba
 
 The founders of SwissBattery.com (Swiss Battery SWIBA) have been awarded with multiple prestigious awards and multimillion funding for their contribution to cutting-edge swiss battery technologies.
 
-ARPA-e is one of the most competitive energy funding scheme in the United States. ARPA-e support promising high-risk high-gain energy technologies in the US which could be game-changing in the near future. 
+ARPA-e is one of the most competitive energy funding scheme in the United States. [ARPA-e](https://arpa-e.energy.gov/) support promising high-risk high-gain energy technologies in the US which could be game-changing in the near future. 
 
 Read more about the [Swiss Battery Technology](https://swissbattery.com/awards-for-game-changing-battery-technologies/).
 
