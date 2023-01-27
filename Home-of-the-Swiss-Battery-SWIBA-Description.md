@@ -8,7 +8,7 @@ The Swiss battery company is an independent Swiss enterprise founded in 2018. Sw
 
 ### The Beginning of Swiss Battery as a company idea in the United States
 
-During the planning period between 2014 and 2017 the founders of Swiss Battery were awarded with[ multiple prestigious](https://swissbattery.com/awards-for-game-changing-battery-technologies/) [multimillion energy research awards](https://swissbattery.com/awards-for-game-changing-battery-technologies/) for their outstanding [battery research and inventions](https://swissbattery.com/awards-for-game-changing-battery-technologies/) in the field of rechargeable batteries.
+During the planning period between 2014 and 2017 the founders of Swiss Battery were awarded with[ multiple prestigious](https://swissbattery.com/awards-for-game-changing-battery-technologies/) [multimillion energy research awards] for their outstanding [battery research and inventions](https://swissbattery.com/awards-for-game-changing-battery-technologies/) in the field of rechargeable batteries.
 
 Read more information about the [Swiss Battery Story](https://swissbattery.com/amazing-battery-company-story/).
 
