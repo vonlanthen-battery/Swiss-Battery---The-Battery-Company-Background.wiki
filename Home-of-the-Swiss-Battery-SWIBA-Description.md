@@ -4,7 +4,7 @@
 
 ## The History of Swiss Battery
 
-The Swiss battery company is an independent Swiss enterprise founded in 2018. Swiss Battery is a [rechargable Swiss batteries](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Lithium-Ion-Battery) and chemical materials’ battery company which was originally founded as a micro entity in the beautiful Capital City of Bern in Switzerland.
+The Swiss battery company is an independent Swiss enterprise founded in 2018. Swiss Battery is a [rechargeable Swiss batteries](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Lithium-Ion-Battery) and [Swiss Battery](https://swissbattery.com/) which was originally founded in the beautiful Capital City of Bern in Switzerland.
 
 ### The Beginning of Swiss Battery as a company idea in the United States
 
