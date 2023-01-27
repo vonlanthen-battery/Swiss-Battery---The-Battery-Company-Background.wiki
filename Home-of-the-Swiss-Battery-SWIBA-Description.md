@@ -26,3 +26,5 @@ ARPA-e is one of the most competitive energy funding scheme in the United States
 
 Read more about the [Swiss Battery Technology](https://swissbattery.com/awards-for-game-changing-battery-technologies/).
 
+Read about the [Nobel Prize in Chemistry 2019 for the Lithium-Ion Battery Technology](https://www.nobelprize.org/prizes/chemistry/2019/summary/)
+
