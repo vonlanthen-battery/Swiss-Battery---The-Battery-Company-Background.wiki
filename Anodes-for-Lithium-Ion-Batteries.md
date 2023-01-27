@@ -15,7 +15,7 @@ Abbreviations: LTO or as chemical formula: Li4Ti5O12
 
 LTO anodes offer a higher discharge rate and performance at different operating temperatures than graphite. Compared to graphite anodes, they are considered even safer because of their high potential and built-in overcharge protection, and have a long service life. However, LTO anodes tend to have a slightly lower energy density and are more expensive than graphite anodes.
 
-LTO anodes are compatible with most cathodes. They are often used in conjunction with high voltage manganese-based materials because of the high potential compared to lithium. LTO has a nominal voltage of 2.4 V, is fast-chargeable and can be discharged with high electrical currents of 10C. LTO is a very safe material, has excellent discharge characteristics at low temperatures and even at temperatures of -30 °C, 80 percent of the capacity is still usable with LTO electrodes - significantly more than with other materials.
+LTO anodes are [Battery Cathodes](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Cathode-materials-for-Batteries). They are often used in conjunction with high voltage manganese-based materials because of the high potential compared to lithium. LTO has a nominal voltage of 2.4 V, is fast-chargeable and can be discharged with high electrical currents of 10C. LTO is a very safe material, has excellent discharge characteristics at low temperatures and even at temperatures of -30 °C, 80 percent of the capacity is still usable with LTO electrodes - significantly more than with other materials.
 
 The specific energy density is low at around 60 Wh/kg and competes less with other lithium-ion systems than with nickel-cadmium batteries. LTO reaches a voltage of 2.8 V when charged, but only 1.8 V when discharged.
 
@@ -36,7 +36,7 @@ Silicon-carbon composites (Si-C composites): Another approach to compensate for 
 
 In primary cells, pure lithium metal is used in the anode, which has a very high energy density. In secondary cells, metallic lithium has hardly been used so far, because when charging the battery there is a risk that the lithium does not deposit evenly on the anode, but grows in the form of tree-like structures (dendrites). In unfavourable cases, these can bore through the separator and trigger a short circuit. The dendrites can also detach from the electrode, causing the battery to lose capacity.
 
-A company has already brought a secondary battery with a lithium metal anode and a polymer electrolyte onto the market.1 Scientists worldwide are working on making lithium metal usable as an anode material for secondary LIB - especially with ceramic solid-state electrolytes.
+A company has already brought a secondary battery with a lithium metal anode and a [Polymers Electrolyte](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Electrolyte-for-Lithium-Ion-Batteries) onto the market.1 Scientists worldwide are working on making lithium metal usable as an anode material for secondary LIB - especially with ceramic [Solid-sate-electrolyte](https://github.com/vonlanthen-battery/Swiss-Battery-The-Battery-Company-Background/wiki/Electrolyte-for-Lithium-Ion-Batteries).
 
 If an anode made of lithium metal is used in the battery types described here, strictly speaking, it is no longer a lithium-ion battery, but a lithium battery, since lithium ions are not intercalated in this anode (intercalation), but lithium ions are reduced to metallic lithium.
 
@@ -48,3 +48,4 @@ with magnesium
 with silicon
 with tin
 
+read more about battery anodes 
