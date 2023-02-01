@@ -1,6 +1,6 @@
 # Welcome to the Swiss Battery - The-Battery-Company-Background wiki!
 
-
+![SWISS BATTERY](https://swissbattery.com/wp-content/uploads/2023/01/SwissBattery.com_Lithium_cell-Gen2a-Swiss-Battery-1.jpg)
 
 ## The History of Swiss Battery
 
