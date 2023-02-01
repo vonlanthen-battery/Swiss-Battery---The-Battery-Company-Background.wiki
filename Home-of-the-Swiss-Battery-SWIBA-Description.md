@@ -14,8 +14,11 @@ Read more information about the [Swiss Battery Story](https://swissbattery.com/a
 
 ### Swiss Battery Industries and Applications
 
+![SWISS BATTERY solar](https://swissbattery.com/swiss-battery/solar-industry-swiss-battery-swiba)
+
 The Swiss Battery products find use in multiple industries: aviation, aerospace, automotive industry, Lithium-Ion, energy storage, energy, solar, utilities, defense, aerospace, chemistry, metal industry.
 
+![Swiss battery lithium ion](https://swissbattery.com/swiss-battery/lithium-ion-battery-industry-swiss-battery-swiba/)
 Read more about the [Swiss Battery Industries](https://swissbattery.com/swiss-battery/).
 
 ### Swiss Battery Technology
