@@ -1,3 +1,4 @@
+`<meta name="google-site-verification" content="AF2MUnAQ7R3z4UmE1r71-thwdjbk70hEjwrqyyP2ywo" />`
 # Lithium-Ion Battery LIB
 
 Without lithium-ion batteries, LIB for short, which belong to the metal-ion batteries, the success of electromobility and portable electrical devices would be unthinkable. They have had the highest growth rates in the global battery market for years.
